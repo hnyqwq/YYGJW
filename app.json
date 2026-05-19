@@ -6,8 +6,8 @@
   ],
   "window": {
     "navigationBarTextStyle": "white",
-    "navigationBarTitleText": "交询指南",
-    "navigationBarBackgroundColor": "#0B6267"
+    "navigationBarTitleText": "云影工具屋",
+    "navigationBarBackgroundColor": "#A2B5D6"
   },
   "style": "v2",
   "componentFramework": "glass-easel",

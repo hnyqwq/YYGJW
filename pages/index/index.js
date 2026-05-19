@@ -1,6 +1,6 @@
 Page({
   data: {
-    downloadUrl: 'https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.metro'
+    downloadUrl: 'https://appgallery.huawei.com/app/detail?id=com.hny.video'
   },
 
   onLoad() {
@@ -32,7 +32,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '交询指南',
+      title: '云影工具屋',
       path: '/pages/index/index',
       imageUrl: '/images/share-icon.png'
     }
@@ -40,7 +40,7 @@ Page({
 
   onShareTimeline() {
     return {
-      title: '交询指南',
+      title: '云影工具屋',
       imageUrl: '/images/share-icon.png'
     }
   }

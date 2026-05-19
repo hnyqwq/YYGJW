@@ -2,19 +2,21 @@
   height: 100vh;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(135deg, #0B6267 0%, #09A0DD 100%);
-  position: relative;
-  overflow: hidden;
+  background: linear-gradient(180deg, #8CC5E8 0%, #B8A0D4 100%);
 }
 
-/* 顶部装饰 */
+/* 顶部装饰 - 云朵效果 */
 .header-decoration {
   position: absolute;
-  top: 0;
+  top: -40rpx;
   left: 0;
   right: 0;
-  height: 300rpx;
-  background: radial-gradient(ellipse at top, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+  height: 400rpx;
+  background: 
+    radial-gradient(ellipse 300rpx 120rpx at 15% 40%, rgba(255, 255, 255, 0.35) 0%, transparent 70%),
+    radial-gradient(ellipse 250rpx 100rpx at 55% 25%, rgba(255, 255, 255, 0.3) 0%, transparent 70%),
+    radial-gradient(ellipse 200rpx 80rpx at 80% 50%, rgba(255, 255, 255, 0.25) 0%, transparent 70%),
+    radial-gradient(ellipse at top, rgba(255, 255, 255, 0.15) 0%, transparent 80%);
 }
 
 /* 主要内容区域 */
@@ -89,7 +91,7 @@
   min-width: 520rpx;
   max-width: 600rpx;
   height: 96rpx;
-  background: linear-gradient(135deg, #0B6267 0%, #09A0DD 100%);
+  background: linear-gradient(180deg, #8CC5E8 0%, #B8A0D4 100%);
   border: 4rpx solid rgba(255, 255, 255, 0.6);
   border-radius: 48rpx;
   display: flex;
