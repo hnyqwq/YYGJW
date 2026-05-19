@@ -1,6 +1,6 @@
 Page({
   data: {
-    downloadUrl: 'https://appgallery.huawei.com/app/detail?id=yylx.hny.qwq'
+    downloadUrl: 'https://appgallery.huawei.com/app/detail?id=yylx.hnyqwq.metro'
   },
 
   onLoad() {
@@ -32,7 +32,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '星河工具盒',
+      title: '交询指南',
       path: '/pages/index/index',
       imageUrl: '/images/share-icon.png'
     }
@@ -40,7 +40,7 @@ Page({
 
   onShareTimeline() {
     return {
-      title: '星河工具盒',
+      title: '交询指南',
       imageUrl: '/images/share-icon.png'
     }
   }

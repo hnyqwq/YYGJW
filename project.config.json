@@ -1,6 +1,6 @@
 {
   "compileType": "miniprogram",
-  "libVersion": "3.14.3",
+  "libVersion": "3.16.0",
   "packOptions": {
     "ignore": [],
     "include": []
@@ -36,7 +36,7 @@
     "tabIndent": "auto",
     "tabSize": 2
   },
-  "appid": "wx46111b7e63236a7a",
+  "appid": "wx01789af8ff289e8f",
   "simulatorPluginLibVersion": {
     "wxext14566970e7e9f62": "2.27.3"
   },
